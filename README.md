@@ -1,97 +1,132 @@
 <p align="center">
-  <img src="https://github.com/7usseinel8areb/7usseinel8areb/blob/main/Assets/Cover.png" alt="Cover Image"/>
+  <img src="https://raw.githubusercontent.com/7usseinel8areb/7usseinel8areb/main/Assets/Cover.png" alt="Cover Image"/>
 </p>
 
 <h2 align="center">
-  <img src ="https://camo.githubusercontent.com/ec5c8741e4ed88b1a5824e32558e15983dbaf6b46ca017418a32e39b4036ba3b/68747470733a2f2f6d65646961322e67697068792e636f6d2f6d656469612f51737347456d706b79454f684243623765312f67697068792e6769663f6369643d656366303565343761306e336769316266716e74716d6f62386739616964316f796a327772336473336d67373030626c267269643d67697068792e676966" width="30" alt="Competitive Programming"/>About Me</h2>
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30" alt=""/> About Me
+</h2>
+
 <p align="center">
-  👋 Hi, I'm <strong>Hussein Mohamed Elghareb</strong>, a dedicated <strong>.NET Backend Developer</strong> and <strong>Software Engineer</strong> from Egypt.  
-  I specialize in <strong>full-stack development</strong>, <strong>microservices architecture</strong>, and <strong>cloud-based systems</strong> on <strong>Azure</strong>, 
-  building scalable and intelligent software solutions with <strong>.NET Core</strong>, <strong>C#</strong>, and both <strong>SQL</strong> and <strong>NoSQL</strong> technologies.
-  </p>
-  <p>
-  <br><br>
-  💼 I have professional experience working at 
-  <a href="https://www.fis.ps/" target="_blank"><strong>FIS</strong></a>, 
-  <a href="https://ertaqy.com/ar-eg/" target="_blank"><strong>Ertaqy</strong></a> and 
-  <a href="https://repoteq.com/" target="_blank"><strong>RepoteQ</strong></a>, 
-  along with proven success in <strong>freelance projects</strong> delivering tailored software solutions for diverse client needs.
-  <br><br>
-  🤖 Experienced in <strong>GenAI</strong> and <strong>external API integrations</strong>, 
-  I focus on creating intelligent, high-performance systems that combine clean architecture with robust engineering practices.
-  <br><br>
-  🌱 Passionate about continuous learning, problem-solving, and innovation — I’m always striving to expand my technical and analytical skills 
-  while contributing to impactful, real-world projects.
-  <br><br>
-  🌟 Let’s connect and build something extraordinary together!
+  👋 I'm <strong>Hussein Mohamed Elghareb</strong>, a <strong>.NET backend engineer</strong> based in Cairo, Egypt.<br/>
+  I build production systems on <strong>.NET</strong>, <strong>SQL Server</strong> and <strong>Azure</strong> — APIs, background
+  workers, real-time features, and the data models underneath them.
+</p>
+
+<p align="center">
+  💼 Currently a <strong>Senior .NET Developer</strong> at
+  <a href="https://www.derayah.com/" target="_blank"><strong>Derayah Financial</strong></a>, a fintech and brokerage
+  platform. Before that I worked at <a href="https://www.fis.ps/" target="_blank"><strong>FIS</strong></a> on financial
+  and insurance backends, and at <a href="https://ertaqy.com/ar-eg/" target="_blank"><strong>Ertaqy</strong></a> and
+  <a href="https://www.repoteq.com/" target="_blank"><strong>RepoteQ</strong></a>.
+</p>
+
+<p align="center">
+  🏗️ I run <strong>QNova</strong>, my own software company. I build Arabic-first systems for the Egyptian market —
+  online stores, management platforms, clinical tools — and package a few of them as products.
+</p>
+
+<p align="center">
+  🌱 Arabic and RTL are the default in what I ship, not an afterthought, because that is what my users actually
+  type into.
 </p>
 
 <h2 align="center">🌐 Social</h2>
 <p align="center">
-  <a href="https://discord.gg/husseinelghareb">
-    <img src="https://img.icons8.com/?size=55&id=30998&format=png&color=000000" alt="Discord"/>
+  <a href="https://github.com/7usseinel8areb" target="_blank" title="GitHub">
+    <img src="https://img.icons8.com/?size=50&id=efFfwotdkiU5&format=png&color=000000" alt="GitHub"/>
   </a>
-  <a href="mailto:hussienelghareb@gmail.com">
-    <img src="https://img.icons8.com/?size=50&id=37246&format=png&color=000000" alt="Email"/>
-  </a>
-  <a href="https://wa.me/+201040983892">
-    <img src="https://img.icons8.com/?size=50&id=16713&format=png&color=000000" alt="WhatsApp"/>
-  </a>
-  <a href="https://www.linkedin.com/in/hussein-elghareb/">
+  <a href="https://www.linkedin.com/in/hussein-elghareb/" target="_blank" title="LinkedIn">
     <img src="https://img.icons8.com/?size=50&id=13930&format=png&color=000000" alt="LinkedIn"/>
   </a>
-</p>
-
-<h2 align="center"><img src="https://github.com/MayarAlaa0/MayarAlaa0/raw/main/Images/Software_Tools.gif?raw=true" width="50" style="margin-right: 10px;" alt="Competitive Programming"/> Tech Stack</h2>
-<p align="center">
-  <img src="https://img.icons8.com/?size=50&id=40669&format=png&color=000000" alt="C++"/>
-  <img src="https://img.icons8.com/?size=50&id=mhwmyz1eu7T5&format=png&color=000000" alt="C#"/>
-  <img src="https://img.icons8.com/?size=60&id=13441&format=png&color=000000" alt="Python"/>
-  <img src="https://img.icons8.com/?size=50&id=PXTY4q2Sq2lG&format=png&color=000000" alt="Javascript"/>
-  <img src="https://img.icons8.com/?size=50&id=RXrON5kyN96A&format=png&color=000000" alt="Database"/>
-  <img src="https://img.icons8.com/?size=50&id=laYYF3dV0Iew&format=png&color=000000" alt="Ms SQL Server"/>
-  <img src="https://img.icons8.com/?size=50&id=20909&format=png&color=000000" alt="HTML"/>
-  <img src="https://img.icons8.com/?size=50&id=21278&format=png&color=000000" alt="CSS"/>
-  <img src="https://img.icons8.com/?size=50&id=EzPCiQUqWWEa&format=png&color=000000" alt="Bootstrap"/>
-  <img src="https://img.icons8.com/?size=50&id=1BC75jFEBED6&format=png&color=000000" alt=".Net Core"/>
-  <img src="https://img.icons8.com/?size=50&id=ezj3zaVtImPg&format=png&color=000000" alt="Visual studio"/>
-  <img src="https://img.icons8.com/?size=50&id=0OQR1FYCuA9f&format=png&color=000000" alt="Visual studio code"/>
-  <img src="https://img.icons8.com/?size=50&id=20906&format=png&color=000000" alt="Git"/>
-  <img src="https://img.icons8.com/?size=50&id=efFfwotdkiU5&format=png&color=000000" alt="GitHub"/>
-  <img src="https://img.icons8.com/?size=50&id=F6H2fsqXKBwH&format=png&color=000000" alt="Notion"/>
-  <img src="https://img.icons8.com/?size=50&id=21049&format=png&color=000000" alt="Trello"/>
+  <a href="mailto:hussienelghareb@gmail.com" title="Email">
+    <img src="https://img.icons8.com/?size=50&id=37246&format=png&color=000000" alt="Email"/>
+  </a>
+  <a href="https://wa.me/+201040983892" target="_blank" title="WhatsApp">
+    <img src="https://img.icons8.com/?size=50&id=16713&format=png&color=000000" alt="WhatsApp"/>
+  </a>
 </p>
 
 <h2 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="50" style="margin-right: 10px;" alt="Competitive Programming"/>
-  Competitive Programming Profiles
+  <img src="https://github.com/MayarAlaa0/MayarAlaa0/raw/main/Images/Software_Tools.gif?raw=true" width="50" alt=""/> Tech Stack
 </h2>
 <p align="center">
-  <a href="https://codeforces.com/profile/7ussein_el8areb">
+  <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10"/>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC"/>
+  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="SignalR"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+<h2 align="center">💼 Experience</h2>
+
+| Period | Role | Company | Focus |
+| :--- | :--- | :--- | :--- |
+| Apr 2026 – Present | **Senior .NET Developer** | [Derayah Financial](https://www.derayah.com/) | Backend services for a fintech and brokerage platform |
+| Oct 2025 – Dec 2025 | .NET Developer | [FIS](https://www.fis.ps/) | Financial and insurance backends on .NET Core and Oracle |
+| Jul 2024 – Sep 2025 | .NET Developer | [Ertaqy](https://ertaqy.com/ar-eg/) | CMS platforms, background workers, API and e-invoicing integrations |
+| Jan 2025 – Mar 2025 | .NET Developer *(part-time)* | [RepoteQ](https://www.repoteq.com/) | E-commerce features and refactoring on .NET MVC |
+
+<h2 align="center">🚀 Live Projects</h2>
+
+| Project | What it does | Live |
+| :--- | :--- | :--- |
+| **متابع — Motabe3** | Tutoring-centre management in Arabic: QR attendance, online exams with a question bank, subscriptions and payments, parent reports | [motabe3.runasp.net](https://motabe3.runasp.net/) |
+| **ليلى — Layla Store** | Online store for a perfume and gift shop in Damietta: catalogue, cart and order handling in Arabic | [layla-store.runasp.net](https://layla-store.runasp.net/) |
+| **Clinical Nerds CDSS** | Clinical decision support for hospital pharmacists, built for a clinical pharmacist client | [clinicalnerds.runasp.net](https://clinicalnerds.runasp.net/) |
+| **فايلو — Vylo** | Short-video storefront: products shown in clips, clear prices, cash on delivery | [vylo.runasp.net](https://vylo.runasp.net/) |
+| **كيونوڤا — QNova** | My company's site — software, apps and digital marketing for small businesses | [q-nova.runasp.net](https://q-nova.runasp.net/) |
+
+<h2 align="center">📦 Products I Build &amp; Sell</h2>
+
+<p align="center">
+  Two products from <a href="https://q-nova.runasp.net/" target="_blank"><strong>QNova</strong></a>, built for other developers and for contractors.
+</p>
+
+| Product | What it is | Demo |
+| :--- | :--- | :--- |
+| **نواة — Nawat** | A .NET 10 SaaS starter kit written Arabic-first: multi-tenancy with query-level isolation, roles, plans and limits, Paymob billing, audit log, full RTL — and no Docker anywhere | [nawat demo](https://7usseinel8areb.github.io/nawat-demo/) |
+| **مستخلص — Mostakhalas** | A subcontractor payment certificate for construction work: executed quantities per item, advance recovery, retention, deductions and tax, printed as an A4 PDF | [mostakhalas demo](https://7usseinel8areb.github.io/mostakhalas-demo/) |
+
+<h2 align="center">
+  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="50" alt=""/> Competitive Programming Profiles
+</h2>
+<p align="center">
+  <a href="https://codeforces.com/profile/7ussein_el8areb" target="_blank">
     <img src="https://img.shields.io/static/v1?style=for-the-badge&message=Codeforces&color=FFFFFF&logo=Codeforces&logoColor=03a89e&label=" alt="Codeforces"/>
   </a>
-  <a href="https://leetcode.com/u/7usseinel8areb/">
+  <a href="https://leetcode.com/u/7usseinel8areb/" target="_blank">
     <img src="https://img.shields.io/static/v1?style=for-the-badge&message=Leetcode&color=000000&logo=Leetcode&logoColor=ffa116&label=" alt="Leetcode"/>
   </a>
 </p>
 
-<h2 align="center"><img src="https://media2.giphy.com/media/Exc9GvjitUCPczepZe/giphy.gif?cid=6c09b952ww5hqudioz93te7r4gzsofvg43s9hkfn2ce2pvbf&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s" width="45" alt="GitHub Trophies"/> GitHub Trophies</h2>
+<h2 align="center">
+  <img src="https://media2.giphy.com/media/Exc9GvjitUCPczepZe/giphy.gif" width="45" alt=""/> GitHub Trophies
+</h2>
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=7usseinel8areb&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
 </p>
 
+<img src="https://raw.githubusercontent.com/7usseinel8areb/7usseinel8areb/main/Assets/api-512d36c09662682717108a38bbb5c57d.gif" width="100%" alt=""/>
 
-<img src="https://github.com/7usseinel8areb/7usseinel8areb/blob/main/Assets/api-512d36c09662682717108a38bbb5c57d.gif" width="100%" alt="GitHub Trophies"/>
 <h2 align="center">📊 GitHub Stats</h2>
-<img src="https://camo.githubusercontent.com/37bb759c1c0d05eff68b5baf688ee96f4b5e484b80a99011ed130f470da82b5c/68747470733a2f2f6769746875622d726561646d652d61637469766974792d67726170682e76657263656c2e6170702f67726170683f757365726e616d653d5869616f6d696e6758267468656d653d78636f646526686964655f626f726465723d74727565" data-canonical-src="https://github-readme-activity-graph.vercel.app/graph?username=7usseinel8areb&amp;theme=xcode&amp;hide_border=true" style="max-width: 100%;">
 <p align="center">
-  <a href="https://github.com/7usseinel8areb">
-    <img src="https://github-readme-stats.vercel.app/api?username=7usseinel8areb&stars=true&include_all_commits=true&hide_border=true&show_icons=true&theme=radical" alt="Hussein Mohamed Elghareb's GitHub stats"/>
+  <a href="https://github.com/7usseinel8areb" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api?username=7usseinel8areb&stars=true&include_all_commits=true&hide_border=true&show_icons=true&theme=radical" alt="GitHub stats"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/7usseinel8areb">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7usseinel8areb&hide_border=true&langs_count=8&layout=compact&theme=radical" alt="Top Languages"/>
+  <a href="https://github.com/7usseinel8areb" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=7usseinel8areb&hide_border=true&langs_count=8&layout=compact&theme=radical" alt="Top languages"/>
   </a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=7usseinel8areb&theme=xcode&hide_border=true" alt="Activity graph" width="100%"/>
 </p>
